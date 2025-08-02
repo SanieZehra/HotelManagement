@@ -1,0 +1,49 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# STS & Eclipse
+.project
+.classpath
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+
+# IntelliJ (optional, if someone opens the project there)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Build
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env
+
+# Test reports
+/test-output/
+*.ser
+
+# Generated
+target/
+bin/
